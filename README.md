@@ -1,5 +1,6 @@
-
 ## Quick start
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fahosnyyy%2Frtdetrv2_pytorch.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fahosnyyy%2Frtdetrv2_pytorch?ref=badge_shield)
+
 
 <details >
 <summary>Setup</summary>
@@ -160,3 +161,7 @@ If you use `RTDETR` or `RTDETRv2` in your work, please use the following BibTeX 
 }
 ```
 </details>
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fahosnyyy%2Frtdetrv2_pytorch.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fahosnyyy%2Frtdetrv2_pytorch?ref=badge_large)
